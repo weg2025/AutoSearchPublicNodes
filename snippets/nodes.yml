@@ -1,89 +1,102 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  country: 🇷🇺 RU
-  delay: 1344
-  name: 10|荷兰 - 阿姆斯特丹 - 1
-  password: hCgbUnMaoAfSgvE8IKdnGu
-  port: 24759
-  server: 77.221.132.206
+- cipher: chacha20-ietf
+  country: 🇺🇸 US
+  delay: 1015
+  name: 10|美国 - 圣荷西 - 1
+  obfs: tls1.2_ticket_auth
+  password: dongtaiwang.com
+  port: 33336
+  protocol: auth_chain_a
+  server: ssr2.762988.xyz
+  type: ssr
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  delay: 1300
+  name: 10|日本 - 东京 - 1
+  password: '123456'
+  port: 5555
+  server: 8.216.8.135
   type: ss
 - cipher: aes-256-gcm
-  delay: 1557
+  delay: 1814
   name: 10|意大利 - 米兰 - 1
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
-  type: ss
-- cipher: aes-256-gcm
-  delay: 666
-  name: 10|意大利 - 米兰 - 2
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
 - cipher: aes-256-gcm
-  delay: 631
+  delay: 1567
+  name: 10|意大利 - 米兰 - 10
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  delay: 2131
+  name: 10|意大利 - 米兰 - 2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  delay: 600
   name: 10|意大利 - 米兰 - 3
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  delay: 2531
+  name: 10|意大利 - 米兰 - 4
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  delay: 569
+  name: 10|意大利 - 米兰 - 5
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  delay: 601
+  name: 10|意大利 - 米兰 - 6
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.18
   type: ss
 - cipher: aes-256-gcm
-  country: 🇳🇿 NZ
-  delay: 630
-  name: 10|意大利 - 米兰 - 4
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  type: ss
-- cipher: aes-256-gcm
-  delay: 638
-  name: 10|意大利 - 米兰 - 5
+  delay: 1425
+  name: 10|意大利 - 米兰 - 7
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.54
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  delay: 633
-  name: 10|意大利 - 米兰 - 6
+  delay: 560
+  name: 10|意大利 - 米兰 - 8
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  delay: 641
-  name: 10|意大利 - 米兰 - 7
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.99
-  type: ss
-- cipher: aes-256-gcm
-  delay: 638
-  name: 10|意大利 - 米兰 - 8
+  delay: 596
+  name: 10|意大利 - 米兰 - 9
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  country: 🇨🇳CN
-  delay: 2124
-  h2-opts: {}
-  http-opts: {}
-  name: 10|中国 - 深圳 - 1
-  network: ws
-  port: 10086
-  server: 39.108.113.127
-  skip-cert-verify: true
-  type: vmess
-  uuid: a625d148-e988-4008-b957-e9051a6371d2
-  ws-opts:
-    path: /
 - country: 🇨🇳CN
-  delay: 2867
+  delay: 406
   name: 10|undefined - undefined - 1
   password: 06cf12a7fab279375e55e2f0cfdef381
   port: 59443
@@ -98,5 +111,14 @@ proxies:
   server: zhilegelian444.bpca2026.top
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
+- name: 12,13|香港|@ripaojiedian
+  network: tcp
+  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+  port: 27110
+  server: hkff.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
   type: trojan
   udp: true
