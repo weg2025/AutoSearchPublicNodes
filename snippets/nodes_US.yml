@@ -1,7 +1,20 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  delay: 1426
+  h2-opts: {}
+  http-opts: {}
+  name: 10|美国 - 洛杉矶 - 2
+  network: tcp
+  port: 443
+  server: 172.236.252.162
+  skip-cert-verify: true
+  type: vmess
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
 - cipher: chacha20-ietf
   country: 🇺🇸 US
-  delay: 1015
+  delay: 1006
   name: 10|美国 - 圣荷西 - 1
   obfs: tls1.2_ticket_auth
   password: dongtaiwang.com

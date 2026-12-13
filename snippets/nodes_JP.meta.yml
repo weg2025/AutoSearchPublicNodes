@@ -7,14 +7,19 @@ proxies:
   sni: admin.blob.core.windows.net
   tls: false
   type: hysteria2
-- cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  delay: 1300
-  name: 10|日本 - 东京 - 1
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.8.135
-  type: ss
+- alterId: 0
+  cipher: auto
+  country: 🇨🇳CN
+  delay: 292
+  h2-opts: {}
+  http-opts: {}
+  name: 10|日本 - Chiyoda City - 1
+  network: tcp
+  port: 443
+  server: 116.206.92.180
+  skip-cert-verify: true
+  type: vmess
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
 - client-fingerprint: chrome
   name: 12|🇯🇵 日本3|@ripaojiedian
   network: ws

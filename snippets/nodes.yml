@@ -1,7 +1,20 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  delay: 1426
+  h2-opts: {}
+  http-opts: {}
+  name: 10|美国 - 洛杉矶 - 2
+  network: tcp
+  port: 443
+  server: 172.236.252.162
+  skip-cert-verify: true
+  type: vmess
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
 - cipher: chacha20-ietf
   country: 🇺🇸 US
-  delay: 1015
+  delay: 1006
   name: 10|美国 - 圣荷西 - 1
   obfs: tls1.2_ticket_auth
   password: dongtaiwang.com
@@ -9,94 +22,84 @@ proxies:
   protocol: auth_chain_a
   server: ssr2.762988.xyz
   type: ssr
+- alterId: 0
+  cipher: auto
+  country: 🇨🇳CN
+  delay: 292
+  h2-opts: {}
+  http-opts: {}
+  name: 10|日本 - Chiyoda City - 1
+  network: tcp
+  port: 443
+  server: 116.206.92.180
+  skip-cert-verify: true
+  type: vmess
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
 - cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  delay: 1300
-  name: 10|日本 - 东京 - 1
-  password: '123456'
-  port: 5555
-  server: 8.216.8.135
-  type: ss
-- cipher: aes-256-gcm
-  delay: 1814
+  delay: 1580
   name: 10|意大利 - 米兰 - 1
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
-- cipher: aes-256-gcm
-  delay: 1567
-  name: 10|意大利 - 米兰 - 10
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.99
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  delay: 2131
-  name: 10|意大利 - 米兰 - 2
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  delay: 600
+  delay: 575
+  name: 10|意大利 - 米兰 - 2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  delay: 607
   name: 10|意大利 - 米兰 - 3
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  delay: 2531
-  name: 10|意大利 - 米兰 - 4
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  delay: 569
-  name: 10|意大利 - 米兰 - 5
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.90
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  delay: 601
-  name: 10|意大利 - 米兰 - 6
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.18
   type: ss
 - cipher: aes-256-gcm
-  delay: 1425
-  name: 10|意大利 - 米兰 - 7
+  delay: 1876
+  name: 10|意大利 - 米兰 - 4
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.54
+  server: 202.50.253.99
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  delay: 560
-  name: 10|意大利 - 米兰 - 8
+  delay: 574
+  name: 10|意大利 - 米兰 - 5
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  delay: 596
-  name: 10|意大利 - 米兰 - 9
+  delay: 2218
+  name: 10|意大利 - 米兰 - 6
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.63
+  server: 202.50.253.81
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  delay: 573
+  name: 10|意大利 - 米兰 - 7
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  delay: 567
+  name: 10|意大利 - 米兰 - 8
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
   type: ss
   udp: true
 - country: 🇨🇳CN
-  delay: 406
+  delay: 138
   name: 10|undefined - undefined - 1
   password: 06cf12a7fab279375e55e2f0cfdef381
   port: 59443
