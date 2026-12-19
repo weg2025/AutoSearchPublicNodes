@@ -26,28 +26,11 @@ proxies:
   sni: 171.22.183.158
   tls: false
   type: hysteria2
-- name: 9|@OutlineReleasedKey
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  sni: 91.211.27.231
-  tls: false
-  type: hysteria2
 - name: 9|@canfingV2rayNG
   password: 0b396097d052915ef304b40d2bda6a2d
   port: 8443
   server: 179.254.94.184
   skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: 9|@B2Hub
-  obfs: salamander
-  obfs-password: 03746726cde807abcdd8a9ec7865afab
-  password: 1028c3c4285a.ba256f2ad3bf32bb
-  port: 500
-  server: 201.24.112.77
-  skip-cert-verify: false
-  sni: hy2.milyvpn.com
   tls: false
   type: hysteria2
 - name: 9|97@v2ray_configs_pools
@@ -96,7 +79,7 @@ proxies:
   sni: www.lovelive-anime.jp
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #1'
+- name: 9|@OutlineReleasedKey
   password: FuxeHy2_2026Pass
   port: 443
   server: 38.207.136.9
@@ -126,7 +109,7 @@ proxies:
   sni: us.accuratenetworkchecker.ir
   tls: false
   type: hysteria2
-- name: 9|@vmesskhodam
+- name: 9|configraygan-11
   obfs: salamander
   obfs-password: jf1hn2edhv06cp6p
   password: StableInternet
@@ -176,7 +159,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #2'
+- name: '9|@OutlineReleasedKey #1'
   password: ZdckBHkteo9SFxcbcz7dVPw1
   port: 34433
   server: sync.lvregina.top
@@ -213,7 +196,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #3'
+- name: '9|@OutlineReleasedKey #2'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 31.58.118.183
@@ -221,48 +204,34 @@ proxies:
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #4'
+- name: '9|@OutlineReleasedKey #3'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #5'
+- name: '9|@OutlineReleasedKey #4'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
   skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '9|@OutlineReleasedKey #6'
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: promo.betust.net
-  skip-cert-verify: true
-  sni: promo.betust.net
   tls: false
   type: hysteria2
 - alpn:
   - h3
-  name: '9|@OutlineReleasedKey #7'
+  name: '9|@OutlineReleasedKey #5'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- alpn:
-  - h2
-  - http/1.1
-  - h3
-  fingerprint: chrome
-  name: 9|245999 | ⚡️Telegram = t.me/SOS...
-  obfs: salamander
-  obfs-password: uc2o7jf2x4v7ftp7
-  password: nugyyys07r3jmobg
-  port: 49279
-  server: dehs5rob.easyiran.org
-  sni: dehs5rob.easyiran.org
+- name: '9|@OutlineReleasedKey #6'
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  port: 443
+  server: 66.90.116.144
+  skip-cert-verify: false
+  sni: app.streamru30.net
   tls: false
   type: hysteria2
 - name: '9|@confiig_hub #1'
@@ -318,7 +287,7 @@ proxies:
 - name: '9|Telegram@vpnjey #14'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJEy
+  password: vpNJEY
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -328,7 +297,7 @@ proxies:
 - name: '9|Telegram@vpnjey #16'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJey
+  password: vpNJEy
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -336,6 +305,16 @@ proxies:
   tls: false
   type: hysteria2
 - name: '9|Telegram@vpnjey #18'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpNJey
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: '9|Telegram@vpnjey #20'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpnJey
