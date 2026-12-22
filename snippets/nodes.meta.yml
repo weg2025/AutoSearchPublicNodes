@@ -1,15 +1,5 @@
 proxies:
-- name: 8|🇸🇬 16@exclavevpn
-  obfs: salamander
-  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
-  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
-  port: 443
-  server: 66.42.62.253
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- name: 8|🇸139909 | Telegram = t.me/SOSk...
+- name: 8|🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
@@ -31,11 +21,15 @@ proxies:
   sni: 91.211.27.231
   tls: false
   type: hysteria2
-- name: '9|@VPsave #1'
-  password: 0b396097d052915ef304b40d2bda6a2d
-  port: 8443
-  server: 179.254.94.184
-  skip-cert-verify: true
+- alpn:
+  - h3
+  name: 9|248987 | Telegram = t.me/SOSke...
+  obfs: salamander
+  obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
+  password: '1798449136'
+  port: 443
+  server: 84.38.185.57
+  sni: us3.lumacache.com
   tls: false
   type: hysteria2
 - name: 9|97@v2ray_configs_pools
@@ -44,6 +38,18 @@ proxies:
   server: 108.181.9.242
   skip-cert-verify: true
   sni: iosapps.itunes.apple.com
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: 9|@meliproxyy
+  obfs: salamander
+  obfs-password: eqzkfwjlso4xl4dn
+  password: 55sr4jfcmwvaddh4
+  port: 27822
+  server: dl.shayanshopsoftnew.ir
+  skip-cert-verify: false
+  sni: dl.shayanshopsoftnew.ir
   tls: false
   type: hysteria2
 - name: 9|Telegram:@v2rayng3
@@ -94,7 +100,7 @@ proxies:
   sni: us.accuratenetworkchecker.ir
   tls: false
   type: hysteria2
-- name: '9|@prrofile_purple | ViP '
+- name: 9|@prrofile_purple | ViP ⚡
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: Telegram
@@ -134,23 +140,13 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '9|@VPsave #2'
+- name: '9|@VPsave #1'
   obfs: salamander
   obfs-password: da46afcd70aee39439c6bfdafa387235
   password: aa1277571258a76e3274aa6bb30e38aa
   port: 443
   server: 48.102.166.185
   skip-cert-verify: false
-  tls: false
-  type: hysteria2
-- name: 9|@ConfigV2RayNG
-  obfs: salamander
-  obfs-password: b42d90fa667942aebc734d60
-  password: b42d90fa667942aebc734d60
-  port: 20000
-  server: 159.13.55.48
-  skip-cert-verify: false
-  sni: hy2-au2.whuiy.xyz
   tls: false
   type: hysteria2
 - name: 9|@KAFING_2
@@ -182,7 +178,7 @@ proxies:
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #2'
+- name: '9|@OutlineReleasedKey #3'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -270,24 +266,16 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- cipher: aes-256-gcm
+- alterId: 0
+  cipher: auto
   country: 🇮🇷IR
-  delay: 2654
+  delay: 1478
+  h2-opts: {}
+  http-opts: {}
   name: 10|德国 - 法兰克福 - 1
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.198
-  type: ss
-- alterId: 0
-  cipher: auto
-  country: 🇺🇸US
-  delay: 2270
-  h2-opts: {}
-  http-opts: {}
-  name: 10|德国 - 法兰克福 - 2
   network: tcp
   port: 1270
-  server: 64.204.147.197
+  server: 151.242.31.143
   skip-cert-verify: true
   tls: true
   type: vmess
@@ -295,13 +283,13 @@ proxies:
 - alterId: 0
   cipher: auto
   country: 🇺🇸US
-  delay: 723
+  delay: 1051
   h2-opts: {}
   http-opts: {}
-  name: 10|美国 - 达拉斯 - 2
+  name: 10|美国 - 波士顿 - 1
   network: tcp
   port: 11371
-  server: 173.232.182.114
+  server: 176.116.34.6
   skip-cert-verify: true
   tls: true
   type: vmess
@@ -309,57 +297,47 @@ proxies:
 - alterId: 0
   cipher: auto
   country: 🇺🇸US
-  delay: 1017
+  delay: 2439
   h2-opts: {}
   http-opts: {}
-  name: 10|美国 - 丹佛 - 1
+  name: 10|美国 - 丹佛 - 2
   network: tcp
   port: 11371
-  server: 76.9.109.15
+  server: 76.9.109.42
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  country: 🇺🇸US
-  delay: 2794
-  h2-opts: {}
-  http-opts: {}
-  name: 10|美国 - 芝加哥 - 3
-  network: tcp
-  port: 1270
-  server: 40.27.216.35
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  country: 🇨🇳CN
-  delay: 416
-  h2-opts: {}
-  http-opts: {}
-  name: 10|中国 - 北京 - 1
-  network: ws
-  port: 10086
-  server: 120.48.133.162
-  skip-cert-verify: true
-  type: vmess
-  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
-  ws-opts:
-    path: /
 - country: 🇨🇳CN
-  delay: 351
+  delay: 2459
   name: 10|undefined - undefined - 1
-  password: ad2ac27a9fa52023755a961d77632f23
+  password: 06cf12a7fab279375e55e2f0cfdef381
+  port: 59443
+  server: ja304.magiclampcloud.cn
+  skip-cert-verify: true
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 1423
+  name: 10|undefined - undefined - 10
+  password: 5f9b5bfbf52c85aeddefdca3abc694b1
+  port: 59443
+  server: tyy129.magiclampcloud.com
+  skip-cert-verify: true
+  sni: tyy129.magiclampcloud.com
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 1119
+  name: 10|undefined - undefined - 11
+  password: 0255972f1b5cc33c6f87fbc561085684
   port: 59443
   server: tyy129.magiclampcloud.com
   skip-cert-verify: true
   type: trojan
   udp: true
 - country: 🇨🇳CN
-  delay: 165
+  delay: 1121
   name: 10|undefined - undefined - 2
   password: 43deb843e3f5da502d0b394995fc42d2
   port: 59443
@@ -369,9 +347,9 @@ proxies:
   type: trojan
   udp: true
 - country: 🇨🇳CN
-  delay: 350
+  delay: 1425
   name: 10|undefined - undefined - 3
-  password: 2fa9fbc5087f5905380fcac2479e2156
+  password: 23516889fd0914ecce15d80d60365c09
   port: 59443
   server: ja262.magiclampcloud.cn
   skip-cert-verify: true
@@ -379,17 +357,27 @@ proxies:
   type: trojan
   udp: true
 - country: 🇨🇳CN
-  delay: 140
+  delay: 1433
   name: 10|undefined - undefined - 4
-  password: 06cf12a7fab279375e55e2f0cfdef381
+  password: 367473e73056a0192925e43298b88201
   port: 59443
-  server: ja304.magiclampcloud.cn
+  server: tyy129.magiclampcloud.com
   skip-cert-verify: true
   type: trojan
   udp: true
 - country: 🇨🇳CN
-  delay: 139
+  delay: 542
   name: 10|undefined - undefined - 5
+  password: 14bac0e43c849123ccb0fd0690f24316
+  port: 59443
+  server: 118.253.167.243
+  skip-cert-verify: true
+  sni: tyy129.magiclampcloud.com
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 1120
+  name: 10|undefined - undefined - 6
   password: 35d0b407d742f02e3aceaa9c28f60e15
   port: 59443
   server: tyy129.magiclampcloud.com
@@ -398,32 +386,33 @@ proxies:
   type: trojan
   udp: true
 - country: 🇨🇳CN
-  delay: 349
-  name: 10|undefined - undefined - 6
-  password: 5f9b5bfbf52c85aeddefdca3abc694b1
+  delay: 1432
+  name: 10|undefined - undefined - 7
+  password: 2fa9fbc5087f5905380fcac2479e2156
   port: 59443
-  server: tyy129.magiclampcloud.com
+  server: ja262.magiclampcloud.cn
   skip-cert-verify: true
-  sni: tyy129.magiclampcloud.com
+  sni: ja262.magiclampcloud.cn
   type: trojan
   udp: true
 - country: 🇨🇳CN
-  delay: 269
-  name: 10|undefined - undefined - 7
+  delay: 1132
+  name: 10|undefined - undefined - 8
+  password: 002023c45d18bca3eba2757bb683309a
+  port: 59443
+  server: ja262.magiclampcloud.cn
+  skip-cert-verify: true
+  sni: ja262.magiclampcloud.cn
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 1425
+  name: 10|undefined - undefined - 9
   password: b6fde90b3a0080e7547099633e8d4a32
   port: 59443
   server: tyy129.magiclampcloud.com
   skip-cert-verify: true
   sni: tyy129.magiclampcloud.com
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 349
-  name: 10|undefined - undefined - 8
-  password: 0255972f1b5cc33c6f87fbc561085684
-  port: 59443
-  server: tyy129.magiclampcloud.com
-  skip-cert-verify: true
   type: trojan
   udp: true
 - name: 12|🇯🇵 日本3|@ripaojiedian
