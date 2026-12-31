@@ -1,82 +1,47 @@
 proxies:
+- cipher: aes-256-gcm
+  country: 🇺🇸US
+  delay: 551
+  name: 10|德国 - 法兰克福 - 1
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.189
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  country: 🇳🇱NL
+  delay: 712
+  name: 10,12|🇩🇪 德国|@ripaojiedian
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: a-3f5364904830.cuivert.ir
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  country: 🇺🇸US
+  delay: 543
+  name: 10|美国 - 纽约 - 1
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.101.118
+  type: ss
 - alterId: 0
   cipher: auto
   country: 🇺🇸US
-  delay: 2742
+  delay: 2618
   h2-opts: {}
   http-opts: {}
-  name: 10|德国 - 法兰克福 - 1
+  name: 10|美国 - 西雅图 - 2
   network: tcp
   port: 1270
-  server: 64.204.147.62
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  country: 🇯🇵JP
-  delay: 171
-  name: 10|日本 - 东京 - 1
-  password: '123456'
-  port: 5555
-  server: 8.216.7.48
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇳🇿NZ
-  delay: 677
-  name: 10|意大利 - 米兰 - 1
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.56
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇳🇿NZ
-  delay: 650
-  name: 10|意大利 - 米兰 - 2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.83
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇳🇿NZ
-  delay: 648
-  name: 10|意大利 - 米兰 - 3
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.74
-  type: ss
-- alterId: 0
-  cipher: auto
-  country: 🇳🇿NZ
-  delay: 1991
-  h2-opts: {}
-  http-opts: {}
-  name: 10|意大利 - 米兰 - 4
-  network: tcp
-  port: 11371
-  server: 202.50.253.60
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  country: 🏁ZZ
-  delay: 2659
-  h2-opts: {}
-  http-opts: {}
-  name: 10|意大利 - 米兰 - 5
-  network: tcp
-  port: 1270
-  server: 185.164.175.44
+  server: 173.232.201.35
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - country: 🇨🇳CN
-  delay: 167
+  delay: 194
   name: 10|undefined - undefined - 1
-  password: 43deb843e3f5da502d0b394995fc42d2
+  password: 970cff306f67f10cb3aa6cad2f73c2e2
   port: 59443
   server: ja262.magiclampcloud.cn
   skip-cert-verify: true
@@ -84,77 +49,8 @@ proxies:
   type: trojan
   udp: true
 - country: 🇨🇳CN
-  delay: 348
+  delay: 227
   name: 10|undefined - undefined - 10
-  password: bb611501dbb9aea577fd803fe11e945d
-  port: 59443
-  server: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  sni: tyy129.magiclampcloud.com
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 94
-  name: 10|undefined - undefined - 11
-  password: 14bac0e43c849123ccb0fd0690f24316
-  port: 59443
-  server: 118.253.167.243
-  skip-cert-verify: true
-  sni: tyy129.magiclampcloud.com
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 184
-  name: 10|undefined - undefined - 2
-  password: 23516889fd0914ecce15d80d60365c09
-  port: 59443
-  server: ja262.magiclampcloud.cn
-  skip-cert-verify: true
-  sni: ja262.magiclampcloud.cn
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 337
-  name: 10|undefined - undefined - 3
-  password: 367473e73056a0192925e43298b88201
-  port: 59443
-  server: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 351
-  name: 10|undefined - undefined - 4
-  password: 5f9b5bfbf52c85aeddefdca3abc694b1
-  port: 59443
-  server: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  sni: tyy129.magiclampcloud.com
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 346
-  name: 10|undefined - undefined - 5
-  password: b6fde90b3a0080e7547099633e8d4a32
-  port: 59443
-  server: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  sni: tyy129.magiclampcloud.com
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 189
-  name: 10|undefined - undefined - 6
-  password: 2fa9fbc5087f5905380fcac2479e2156
-  port: 59443
-  server: ja262.magiclampcloud.cn
-  skip-cert-verify: true
-  sni: ja262.magiclampcloud.cn
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 352
-  name: 10|undefined - undefined - 7
   password: e1cb7ebf88a4b935a9ccc5378660ecc2
   port: 59443
   server: tyy129.magiclampcloud.com
@@ -163,8 +59,57 @@ proxies:
   type: trojan
   udp: true
 - country: 🇨🇳CN
-  delay: 333
-  name: 10|undefined - undefined - 8
+  delay: 77
+  name: 10|undefined - undefined - 11
+  password: 43deb843e3f5da502d0b394995fc42d2
+  port: 59443
+  server: ja262.magiclampcloud.cn
+  skip-cert-verify: true
+  sni: ja262.magiclampcloud.cn
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 190
+  name: 10|undefined - undefined - 2
+  password: 2fa9fbc5087f5905380fcac2479e2156
+  port: 59443
+  server: ja262.magiclampcloud.cn
+  skip-cert-verify: true
+  sni: ja262.magiclampcloud.cn
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 216
+  name: 10|undefined - undefined - 3
+  password: bb611501dbb9aea577fd803fe11e945d
+  port: 59443
+  server: tyy129.magiclampcloud.com
+  skip-cert-verify: true
+  sni: tyy129.magiclampcloud.com
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 196
+  name: 10|undefined - undefined - 4
+  password: 367473e73056a0192925e43298b88201
+  port: 59443
+  server: tyy129.magiclampcloud.com
+  skip-cert-verify: true
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 216
+  name: 10|undefined - undefined - 5
+  password: 5f9b5bfbf52c85aeddefdca3abc694b1
+  port: 59443
+  server: tyy129.magiclampcloud.com
+  skip-cert-verify: true
+  sni: tyy129.magiclampcloud.com
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 216
+  name: 10|undefined - undefined - 6
   password: ad2ac27a9fa52023755a961d77632f23
   port: 59443
   server: tyy129.magiclampcloud.com
@@ -172,36 +117,76 @@ proxies:
   type: trojan
   udp: true
 - country: 🇨🇳CN
-  delay: 342
+  delay: 216
+  name: 10|undefined - undefined - 7
+  password: 14bac0e43c849123ccb0fd0690f24316
+  port: 59443
+  server: 118.253.167.243
+  skip-cert-verify: true
+  sni: tyy129.magiclampcloud.com
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 227
+  name: 10|undefined - undefined - 8
+  password: 23516889fd0914ecce15d80d60365c09
+  port: 59443
+  server: ja262.magiclampcloud.cn
+  skip-cert-verify: true
+  sni: ja262.magiclampcloud.cn
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 216
   name: 10|undefined - undefined - 9
-  password: 35d0b407d742f02e3aceaa9c28f60e15
+  password: b6fde90b3a0080e7547099633e8d4a32
   port: 59443
   server: tyy129.magiclampcloud.com
   skip-cert-verify: true
   sni: tyy129.magiclampcloud.com
   type: trojan
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 12|🇭🇰 香港|@ripaojiedian
-  password: '428873705822'
-  port: 30341
-  server: 34.150.88.71
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 12|🇸🇬 新加坡|@ripaojiedian
-  password: '428873705822'
-  port: 30341
-  server: 172.104.52.204
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 12|🇩🇪 德国|@ripaojiedian
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+- name: 12|🇹🇼 台湾2|@ripaojiedian
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
   port: 443
-  server: a-3f5364904830.cuivert.ir
-  type: ss
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
   udp: true
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: /images
+- alterId: 0
+  cipher: auto
+  name: 12,13|美国4|@ripaojiedian
+  network: ws
+  port: '443'
+  server: guanwang.awsno.com
+  servername: guanwang.awsno.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+- name: 13|台湾2|@ripaojiedian
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: '%2Fimages'
 - name: 14|JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

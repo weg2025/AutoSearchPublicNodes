@@ -1,15 +1,5 @@
 proxies:
-- name: 8,9|vpnbaz
-  obfs: salamander
-  obfs-password: 141bykif4148rtll
-  password: 5wnfo81jw35128k0
-  port: 48295
-  server: 31.76.27.151
-  skip-cert-verify: false
-  sni: 31.76.27.151
-  tls: false
-  type: hysteria2
-- name: 8|139909 | ⚡️Telegram = t.me/SOS...
+- name: 8|🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
@@ -17,7 +7,7 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #2'
+- name: 9|@OutlineReleasedKey
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
@@ -59,13 +49,6 @@ proxies:
   sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #3'
-  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
-  port: 37447
-  server: 31.56.184.37
-  sni: sin.wolfrzb.com
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
   name: 9|  [Telegram:tik7net_vpn]
@@ -76,6 +59,16 @@ proxies:
   server: dl.shayanshopsoftnew.ir
   skip-cert-verify: false
   sni: dl.shayanshopsoftnew.ir
+  tls: false
+  type: hysteria2
+- name: 9|vpnbaz
+  obfs: salamander
+  obfs-password: 141bykif4148rtll
+  password: 5wnfo81jw35128k0
+  port: 48295
+  server: 31.76.27.151
+  skip-cert-verify: false
+  sni: 31.76.27.151
   tls: false
   type: hysteria2
 - name: 9|Telegram:@v2rayng3
@@ -156,7 +149,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #4'
+- name: '9|@OutlineReleasedKey #2'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 103.97.91.17
@@ -164,7 +157,15 @@ proxies:
   sni: la.freeguard.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #5'
+- name: '9|@OutlineReleasedKey #3'
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: 2443
+  server: 209.50.228.248
+  skip-cert-verify: true
+  sni: ma2.freeguard.org
+  tls: false
+  type: hysteria2
+- name: '9|@OutlineReleasedKey #4'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 23.82.99.162
@@ -172,11 +173,19 @@ proxies:
   sni: dal3.freeguard.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #6'
+- name: '9|@OutlineReleasedKey #5'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 51.81.87.73
   sni: rs6.freeguard.org
+  tls: false
+  type: hysteria2
+- name: '9|@OutlineReleasedKey #6'
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  port: 443
+  server: promo.betust.net
+  skip-cert-verify: true
+  sni: promo.betust.net
   tls: false
   type: hysteria2
 - name: 9|@zyzzzoao
@@ -186,14 +195,6 @@ proxies:
   port: 443
   server: cn2-1.biuioi.eu.org
   sni: cn2-1.biuioi.eu.org
-  tls: false
-  type: hysteria2
-- name: 9|35@oneclickvpnkeys
-  password: dongtaiwang.com
-  port: 22000
-  server: 62.210.124.146
-  skip-cert-verify: true
-  sni: www.microsoft.com
   tls: false
   type: hysteria2
 - name: 9|@WallWeb Enzonic  France Rouba...
@@ -214,56 +215,6 @@ proxies:
   server: eu1.px.enzonic.com
   skip-cert-verify: false
   sni: eu1.px.enzonic.com
-  tls: false
-  type: hysteria2
-- name: 9|254010 | ⚡️Telegram = t.me/SOS...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.233.38.91
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
-- name: 9|🇳🇱254012 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.233.38.94
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
-- name: 9|🇳🇱254045 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.235.164.147
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
-- name: 9|🇳🇱254053 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.235.182.106
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
-- name: 9|🇳🇱254046 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.239.237.61
-  skip-cert-verify: true
-  sni: api.push.apple.com
   tls: false
   type: hysteria2
 - name: '9|@confiig_hub #1'
@@ -316,6 +267,15 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
+- name: 9|254686 | ⚡Telegram = t.me/SOSk...
+  obfs: salamander
+  obfs-password: bstvav34c52yyiry
+  password: vn6ur865fuguzrhm
+  port: 10646
+  server: 156.231.116.252
+  sni: 156.231.116.252
+  tls: false
+  type: hysteria2
 - name: '9|Telegram@vpnjey #8'
   obfs: salamander
   obfs-password: Telegram@vpnjey
@@ -366,84 +326,49 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
+- cipher: aes-256-gcm
+  country: 🇺🇸US
+  delay: 551
+  name: 10|德国 - 法兰克福 - 1
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.189
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  country: 🇳🇱NL
+  delay: 712
+  name: 10,12|🇩🇪 德国|@ripaojiedian
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: a-3f5364904830.cuivert.ir
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  country: 🇺🇸US
+  delay: 543
+  name: 10|美国 - 纽约 - 1
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.101.118
+  type: ss
 - alterId: 0
   cipher: auto
   country: 🇺🇸US
-  delay: 2742
+  delay: 2618
   h2-opts: {}
   http-opts: {}
-  name: 10|德国 - 法兰克福 - 1
+  name: 10|美国 - 西雅图 - 2
   network: tcp
   port: 1270
-  server: 64.204.147.62
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  country: 🇯🇵JP
-  delay: 171
-  name: 10|日本 - 东京 - 1
-  password: '123456'
-  port: 5555
-  server: 8.216.7.48
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇳🇿NZ
-  delay: 677
-  name: 10|意大利 - 米兰 - 1
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.56
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇳🇿NZ
-  delay: 650
-  name: 10|意大利 - 米兰 - 2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.83
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇳🇿NZ
-  delay: 648
-  name: 10|意大利 - 米兰 - 3
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.74
-  type: ss
-- alterId: 0
-  cipher: auto
-  country: 🇳🇿NZ
-  delay: 1991
-  h2-opts: {}
-  http-opts: {}
-  name: 10|意大利 - 米兰 - 4
-  network: tcp
-  port: 11371
-  server: 202.50.253.60
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  country: 🏁ZZ
-  delay: 2659
-  h2-opts: {}
-  http-opts: {}
-  name: 10|意大利 - 米兰 - 5
-  network: tcp
-  port: 1270
-  server: 185.164.175.44
+  server: 173.232.201.35
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - country: 🇨🇳CN
-  delay: 167
+  delay: 194
   name: 10|undefined - undefined - 1
-  password: 43deb843e3f5da502d0b394995fc42d2
+  password: 970cff306f67f10cb3aa6cad2f73c2e2
   port: 59443
   server: ja262.magiclampcloud.cn
   skip-cert-verify: true
@@ -451,77 +376,8 @@ proxies:
   type: trojan
   udp: true
 - country: 🇨🇳CN
-  delay: 348
+  delay: 227
   name: 10|undefined - undefined - 10
-  password: bb611501dbb9aea577fd803fe11e945d
-  port: 59443
-  server: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  sni: tyy129.magiclampcloud.com
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 94
-  name: 10|undefined - undefined - 11
-  password: 14bac0e43c849123ccb0fd0690f24316
-  port: 59443
-  server: 118.253.167.243
-  skip-cert-verify: true
-  sni: tyy129.magiclampcloud.com
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 184
-  name: 10|undefined - undefined - 2
-  password: 23516889fd0914ecce15d80d60365c09
-  port: 59443
-  server: ja262.magiclampcloud.cn
-  skip-cert-verify: true
-  sni: ja262.magiclampcloud.cn
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 337
-  name: 10|undefined - undefined - 3
-  password: 367473e73056a0192925e43298b88201
-  port: 59443
-  server: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 351
-  name: 10|undefined - undefined - 4
-  password: 5f9b5bfbf52c85aeddefdca3abc694b1
-  port: 59443
-  server: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  sni: tyy129.magiclampcloud.com
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 346
-  name: 10|undefined - undefined - 5
-  password: b6fde90b3a0080e7547099633e8d4a32
-  port: 59443
-  server: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  sni: tyy129.magiclampcloud.com
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 189
-  name: 10|undefined - undefined - 6
-  password: 2fa9fbc5087f5905380fcac2479e2156
-  port: 59443
-  server: ja262.magiclampcloud.cn
-  skip-cert-verify: true
-  sni: ja262.magiclampcloud.cn
-  type: trojan
-  udp: true
-- country: 🇨🇳CN
-  delay: 352
-  name: 10|undefined - undefined - 7
   password: e1cb7ebf88a4b935a9ccc5378660ecc2
   port: 59443
   server: tyy129.magiclampcloud.com
@@ -530,8 +386,57 @@ proxies:
   type: trojan
   udp: true
 - country: 🇨🇳CN
-  delay: 333
-  name: 10|undefined - undefined - 8
+  delay: 77
+  name: 10|undefined - undefined - 11
+  password: 43deb843e3f5da502d0b394995fc42d2
+  port: 59443
+  server: ja262.magiclampcloud.cn
+  skip-cert-verify: true
+  sni: ja262.magiclampcloud.cn
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 190
+  name: 10|undefined - undefined - 2
+  password: 2fa9fbc5087f5905380fcac2479e2156
+  port: 59443
+  server: ja262.magiclampcloud.cn
+  skip-cert-verify: true
+  sni: ja262.magiclampcloud.cn
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 216
+  name: 10|undefined - undefined - 3
+  password: bb611501dbb9aea577fd803fe11e945d
+  port: 59443
+  server: tyy129.magiclampcloud.com
+  skip-cert-verify: true
+  sni: tyy129.magiclampcloud.com
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 196
+  name: 10|undefined - undefined - 4
+  password: 367473e73056a0192925e43298b88201
+  port: 59443
+  server: tyy129.magiclampcloud.com
+  skip-cert-verify: true
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 216
+  name: 10|undefined - undefined - 5
+  password: 5f9b5bfbf52c85aeddefdca3abc694b1
+  port: 59443
+  server: tyy129.magiclampcloud.com
+  skip-cert-verify: true
+  sni: tyy129.magiclampcloud.com
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 216
+  name: 10|undefined - undefined - 6
   password: ad2ac27a9fa52023755a961d77632f23
   port: 59443
   server: tyy129.magiclampcloud.com
@@ -539,9 +444,29 @@ proxies:
   type: trojan
   udp: true
 - country: 🇨🇳CN
-  delay: 342
+  delay: 216
+  name: 10|undefined - undefined - 7
+  password: 14bac0e43c849123ccb0fd0690f24316
+  port: 59443
+  server: 118.253.167.243
+  skip-cert-verify: true
+  sni: tyy129.magiclampcloud.com
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 227
+  name: 10|undefined - undefined - 8
+  password: 23516889fd0914ecce15d80d60365c09
+  port: 59443
+  server: ja262.magiclampcloud.cn
+  skip-cert-verify: true
+  sni: ja262.magiclampcloud.cn
+  type: trojan
+  udp: true
+- country: 🇨🇳CN
+  delay: 216
   name: 10|undefined - undefined - 9
-  password: 35d0b407d742f02e3aceaa9c28f60e15
+  password: b6fde90b3a0080e7547099633e8d4a32
   port: 59443
   server: tyy129.magiclampcloud.com
   skip-cert-verify: true
@@ -681,20 +606,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- cipher: chacha20-ietf-poly1305
-  name: 12|🇭🇰 香港|@ripaojiedian
-  password: '428873705822'
-  port: 30341
-  server: 34.150.88.71
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 12|🇸🇬 新加坡|@ripaojiedian
-  password: '428873705822'
-  port: 30341
-  server: 172.104.52.204
-  type: ss
-  udp: true
 - name: 12|🇯🇵 日本3|@ripaojiedian
   network: ws
   port: 443
@@ -733,28 +644,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- flow: xtls-rprx-vision
-  name: 12,13|日本6|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  server: 107.148.1.50
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: d9ea0c5c-87d9-4975-84de-fd999eacd4c3
-- cipher: chacha20-ietf-poly1305
-  name: 12|🇩🇪 德国|@ripaojiedian
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  port: 443
-  server: a-3f5364904830.cuivert.ir
-  type: ss
-  udp: true
 - name: 12|🇺🇸 美国1|@ripaojiedian
   network: ws
   port: 443
@@ -775,7 +664,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - flow: xtls-rprx-vision
-  name: 12,13|香港2|@ripaojiedian
+  name: 12,13|香港|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -788,22 +677,58 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
-- flow: xtls-rprx-vision
-  name: 12,13|韩国|@ripaojiedian
-  network: tcp
+  uuid: f64f5c6c-33bc-4009-b6de-981407bc2289
+- client-fingerprint: firefox
+  name: 12|🇭🇰 香港2|@ripaojiedian
+  network: ws
   port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  server: 107.149.126.51
-  servername: www.17173.com
+  server: 104.17.182.135
+  servername: firefly04.pages.dev
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
-  uuid: e13ff430-227d-4a6b-b890-20a0851699b9
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  ws-opts:
+    headers:
+      Host: firefly04.pages.dev
+    path: /FireflyIsTrue
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  name: 12|🇰🇷 韩国2|@ripaojiedian
+  network: ws
+  port: 37020
+  server: 124.57.36.207
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  name: 12|🇰🇷 韩国|@ripaojiedian
+  network: ws
+  port: 58337
+  server: 152.67.211.114
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /
+    v2ray-http-upgrade: false
 - flow: xtls-rprx-vision
   name: 12,13|台湾|@ripaojiedian
   network: tcp
@@ -818,9 +743,38 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: f7a7f0a5-b321-4572-9e76-12d733d294fc
+  uuid: 2cccbfc5-d9d6-42e9-9174-ed8854bef1be
+- name: 12|🇹🇼 台湾2|@ripaojiedian
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: /images
+- alterId: 0
+  cipher: auto
+  name: 12,13|美国4|@ripaojiedian
+  network: ws
+  port: '443'
+  server: guanwang.awsno.com
+  servername: guanwang.awsno.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
 - flow: xtls-rprx-vision
-  name: 12,13|新加坡2|@ripaojiedian
+  name: 12,13|新加坡|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -833,7 +787,41 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
+  uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
+- client-fingerprint: firefox
+  name: 12|🇺🇸 美国5|@ripaojiedian
+  network: ws
+  port: 443
+  server: 47.77.185.194
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  name: 12|🇯🇵 日本6|@ripaojiedian
+  network: ws
+  port: 15039
+  server: 152.69.201.51
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: /
+    v2ray-http-upgrade: false
 - flow: ''
   name: 13|美国|@ripaojiedian
   network: ws
@@ -994,6 +982,93 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- client-fingerprint: firefox
+  flow: ''
+  name: 13|香港2|@ripaojiedian
+  network: ws
+  port: 443
+  server: 104.17.182.135
+  servername: firefly04.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  ws-opts:
+    headers:
+      Host: firefly04.pages.dev
+    path: '%2FFireflyIsTrue'
+- client-fingerprint: firefox
+  flow: ''
+  name: 13|韩国2|@ripaojiedian
+  network: ws
+  port: 37020
+  server: 124.57.36.207
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: '%2F'
+- client-fingerprint: firefox
+  flow: ''
+  name: 13|韩国|@ripaojiedian
+  network: ws
+  port: 58337
+  server: 152.67.211.114
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: '%2F'
+- name: 13|台湾2|@ripaojiedian
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: '%2Fimages'
+- client-fingerprint: firefox
+  flow: ''
+  name: 13|美国5|@ripaojiedian
+  network: ws
+  port: 443
+  server: 47.77.185.194
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: '%2F'
+- client-fingerprint: firefox
+  flow: ''
+  name: 13|日本6|@ripaojiedian
+  network: ws
+  port: 15039
+  server: 152.69.201.51
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: '%2F'
 - name: 14|CA_speednode_0001
   port: 443
   server: 142.44.210.129
