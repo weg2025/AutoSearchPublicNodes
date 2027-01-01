@@ -146,19 +146,6 @@ proxies:
   sni: tyy129.magiclampcloud.com
   type: trojan
   udp: true
-- name: 12|🇹🇼 台湾2|@ripaojiedian
-  network: ws
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  port: 443
-  server: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
-  sni: zephyr-tw1.bpca2026.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: zephyr-tw1.bpca2026.top
-    path: /images
 - alterId: 0
   cipher: auto
   name: 12,13|美国4|@ripaojiedian
@@ -175,30 +162,19 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- name: 13|台湾2|@ripaojiedian
+- alterId: 0
+  cipher: auto
+  name: 12,13|美国5|@ripaojiedian
   network: ws
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  port: 443
-  server: zephyr-tw1.bpca2026.top
+  port: '443'
+  server: 172.67.190.164
+  servername: guanwang.awsno.com
   skip-cert-verify: true
-  sni: zephyr-tw1.bpca2026.top
-  type: trojan
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   ws-opts:
     headers:
-      Host: zephyr-tw1.bpca2026.top
-    path: '%2Fimages'
-- name: 14|JP_speednode_0046
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- name: 14|JP_speednode_0047
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  type: trojan
-  udp: true
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
